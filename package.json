@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "apify": "^3.8.0"
+  },
+  "name": "cn-us-market-quotes",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.3.0"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "preset": {
+      "title": "Index preset",
+      "type": "string",
+      "editor": "select",
+      "description": "One-click index pack: cn-index (SSE/SZSE/ChiNext), hk-index (Hang Seng), us-index (Nasdaq/S&P 500/Dow), global-index (all). Can combine with symbols.",
+      "enum": [
+        "cn-index",
+        "hk-index",
+        "us-index",
+        "global-index"
+      ],
+      "enumTitles": [
+        "China indices",
+        "HK index",
+        "US indices",
+        "Global indices"
+      ]
+    },
+    "symbols": {
+      "title": "Symbols",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Up to 50 symbols per run. A-shares: 600519, 000001, 600519.SH, sh000001. HK: 00700 or 00700.HK, HSI. US: AAPL, NVDA, IXIC, INX, DJI. Duplicates are removed.",
+      "prefill": [
+        "600519",
+        "000001",
+        "00700",
+        "AAPL",
+        "NVDA"
+      ]
+    }
+  }
+}
